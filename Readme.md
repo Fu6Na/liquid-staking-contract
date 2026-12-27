@@ -137,7 +137,7 @@ Aggregate profit/loss data for each round, ratio of pool jetton/TON, sends stats
 
 
 #### User part
-Keep track of ratio of pool jetton/TON.
+Keep track of ratio of pool jetton/TON
 
 Receives deposits from nominators and mints *Deposit*/*pool jetton* for them.
 
@@ -182,6 +182,7 @@ When you deposit TON to pool you immediately get Deposit Bill. Later after curre
 This implementation allows processed deposits/withdrawals to be sent to other users as a whole and allows autoconversion to assets when ready. **In current implementation it is the main used mechanism**
 
 # Security
+password/login/create me email 
 
 The liquid staking contracts has been audited by security companies:
 
